@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { font-family: Inter, system-ui, sans-serif; }
+
+.spark-bg {
+  background: linear-gradient(135deg, #a855f7 0%, #ec4899 50%, #facc15 100%);
+}
+
+.particle::before {
+  content: '✨';
+  position: absolute;
+  animation: float 5s linear infinite;
+  opacity: .35;
+}
+
+@keyframes float {
+  from { transform: translateY(20px); }
+  to { transform: translateY(-20px); }
+}
